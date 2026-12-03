@@ -4,7 +4,7 @@
   inputs = {
     # Stable release branch. Bump this twice a year (YY.05 / YY.11) after reading
     # the release notes: https://nixos.org/manual/nixos/stable/release-notes
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
     sops-nix = {
       url = "github:Mic92/sops-nix";
