@@ -7,7 +7,7 @@ NIX_OPS_FLAKE = "github:barstown/nix-ops"
 JUST_UNSTABLE = "1"
 
 [tools]
-"aqua:casey/just" = "1.59.0"
+"aqua:casey/just" = "1.60.0"
 "aqua:charmbracelet/gum" = "2.0.2"
 "aqua:cli/cli" = "2.108.0"
 "aqua:FiloSottile/age" = "1.4.0"
